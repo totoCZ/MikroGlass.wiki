@@ -20,4 +20,4 @@ Looking glass system for Mikrotik RouterOS.
   * [Andrew Cox](https://github.com/andrewcoxbigair)
 
 ## Screenshot
-![screenshot](images/mikroglass.png)
+![screenshot](https://github.com/TomHetmer/MikroGlass/wiki/images/mikroglass.png)
