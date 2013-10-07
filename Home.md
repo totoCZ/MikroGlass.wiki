@@ -1,7 +1,8 @@
 # MikroGlass
-[reddit thread](http://www.reddit.com/r/mikrotik/comments/1lxe7g/anyone_interested_in_a_looking_glass_for_routeros/)
+Looking glass system for Mikrotik RouterOS. [reddit thread](http://www.reddit.com/r/mikrotik/comments/1lxe7g/anyone_interested_in_a_looking_glass_for_routeros/)
 
-Looking glass system for Mikrotik RouterOS.
+### Working demo
+**http://mikroglass.hetmer.net**
 
 ## Features
   * Ping
