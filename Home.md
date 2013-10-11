@@ -14,7 +14,7 @@ Looking glass system for Mikrotik RouterOS. [reddit thread](http://www.reddit.co
   * [E-Mouse SKY-NET](http://lg.emouse.pl/)
 
 ## Credits
-  * [Tom Hetmer](http://hetmer.net)
+  * [Tom Hetmer](https://github.com/TomHetmer)
   * [Andrew Cox](https://github.com/andrewcoxbigair)
 
 ## Screenshot
