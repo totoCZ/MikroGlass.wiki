@@ -16,9 +16,5 @@ Looking glass system for Mikrotik RouterOS. [reddit thread](http://www.reddit.co
   * [BigAir Community Broadband](https://lg.bacb.com.au/)
   * [E-Mouse SKY-NET](http://lg.emouse.pl/)
 
-## Credits
-  * [Tom Hetmer](https://github.com/TomHetmer)
-  * [Andrew Cox](https://github.com/andrewcoxbigair)
-
 ## Screenshot
 ![screenshot](https://github.com/TomHetmer/MikroGlass/wiki/images/mikroglass.png)
