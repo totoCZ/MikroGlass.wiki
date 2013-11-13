@@ -1,6 +1,3 @@
-## Online DEMO
-**http://hetmer.alwaysdata.net**
-
 ## Features
   * Ping
   * Traceroute
