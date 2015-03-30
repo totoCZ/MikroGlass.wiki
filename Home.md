@@ -9,6 +9,7 @@
   * [inAsset Networks](https://inasset.es/lg/)
   * [BigAir Community Broadband](https://lg.bacb.com.au/)
   * [E-Mouse SKY-NET](http://lg.emouse.pl/)
+  * [Optronet](http://lg.optronet.pl/)
   * add your own please
 
 ## Screenshot
