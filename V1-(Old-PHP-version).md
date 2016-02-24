@@ -1,3 +1,7 @@
+This is an archived page for the old MikroGlass version 1.
+
+***
+
 ## Features
   * Ping
   * Traceroute
@@ -6,11 +10,9 @@
   * works over SSH, Linux and Windows supported (Putty Link)
 
 ## Users
-  * [inAsset Networks](https://inasset.es/lg/)
   * [BigAir Community Broadband](https://lg.bacb.com.au/)
   * [E-Mouse SKY-NET](http://lg.emouse.pl/)
   * [Optronet](http://lg.optronet.pl/)
-  * add your own please
 
 ## Screenshot
 ![screenshot](https://github.com/TomHetmer/MikroGlass/wiki/images/mikroglass.png)
